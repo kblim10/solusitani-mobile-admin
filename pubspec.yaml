@@ -1,0 +1,36 @@
+name: pt_bas_admin_app
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Ikon gaya iOS (Default)
+  cupertino_icons: ^1.0.8
+
+  # --- PACKAGE UNTUK FITUR PROFIL & MEDIA ---
+  image_picker: ^1.0.7       # Mengambil gambar dari Kamera/Galeri
+  shared_preferences: ^2.2.2 # Menyimpan data Profil & Mitra secara permanen
+
+  # --- PACKAGE UNTUK FITUR PDF RESI (PENTING) ---
+  pdf: ^3.10.4               # Membuat dokumen PDF
+  path_provider: ^2.1.1      # Mencari folder penyimpanan di HP
+  open_file: ^3.3.2          # Membuka file PDF otomatis setelah diunduh
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Mendaftarkan aset gambar
+  assets:
+    - assets/logo.png
