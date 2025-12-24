@@ -23,6 +23,11 @@ dependencies:
   path_provider: ^2.1.1      # Mencari folder penyimpanan di HP
   open_file: ^3.3.2          # Membuka file PDF otomatis setelah diunduh
 
+  # --- PACKAGE UNTUK AI & HUGGING FACE ---
+  huggingface_client: ^0.1.0 # Client untuk Hugging Face Inference API
+  http: ^1.2.0               # HTTP client untuk API calls
+  dio: ^5.4.0                # Advanced HTTP client dengan interceptors
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
